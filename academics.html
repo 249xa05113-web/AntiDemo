@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Academics – Greenfield College</title>
+    <meta name="description"
+        content="Explore 20+ undergraduate, postgraduate, and research programs at Greenfield College across 10 departments." />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="page-loader">
+        <div class="loader-logo">Greenfield College</div>
+        <div class="loader-bar">
+            <div class="loader-fill"></div>
+        </div>
+    </div>
+
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-icon">🎓</div>
+                <div>
+                    <div class="logo-name">Greenfield College</div>
+                    <div class="logo-tagline">Excellence in Education Since 1985</div>
+                </div>
+            </a>
+            <div class="nav-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="academics.html"
+                    class="active">Academics</a><a href="admissions.html">Admissions</a><a
+                    href="faculty.html">Faculty</a><a href="campus.html">Campus Life</a><a
+                    href="contact.html">Contact</a></div>
+            <div class="nav-actions"><button class="theme-toggle">🌙</button><a href="admissions.html"
+                    class="btn btn-primary btn-sm">Apply Now</a><button class="hamburger"
+                    id="hamburger"><span></span><span></span><span></span></button></div>
+        </div>
+    </nav>
+    <nav class="mobile-nav" id="mobileNav"><a href="index.html">🏠 Home</a><a href="about.html">🏛️ About Us</a><a
+            href="academics.html">📚 Academics</a><a href="admissions.html">📝 Admissions</a><a
+            href="faculty.html">👩‍🏫 Faculty</a><a href="campus.html">🎭 Campus Life</a><a href="contact.html">📞
+            Contact</a></nav>
+
+    <section class="page-hero">
+        <div class="container">
+            <div class="page-hero-content">
+                <div class="breadcrumb"><a href="index.html">Home</a> › <span>Academics</span></div>
+                <h1>Academic Programs</h1>
+                <p style="color:rgba(255,255,255,.8);max-width:540px;margin-top:.75rem">Discover 20+ programs designed
+                    to prepare you for a dynamic, global career. Filter by level and department.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-pad">
+        <div class="container">
+            <div
+                style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-bottom:2rem">
+                <div>
+                    <div class="section-label">Programs</div>
+                    <h2 class="section-title" style="margin-bottom:0">All Courses</h2>
+                </div>
+                <div class="search-box"><span class="search-icon">🔍</span><input type="text"
+                        placeholder="Search programs..." data-search="programsGrid" /></div>
+            </div>
+
+            <!-- Tabs -->
+            <div data-tabs>
+                <div class="tabs">
+                    <button class="tab-btn active" data-tab="ug">🎓 Undergraduate (UG)</button>
+                    <button class="tab-btn" data-tab="pg">📜 Postgraduate (PG)</button>
+                    <button class="tab-btn" data-tab="phd">🔬 Doctoral (Ph.D.)</button>
+                    <button class="tab-btn" data-tab="cert">📋 Certificate Courses</button>
+                </div>
+
+                <!-- UG -->
+                <div class="tab-content active" data-tab-content="ug">
+                    <div class="grid-3" id="programsGrid">
+                        <div class="prog-card reveal"
+                            data-searchable="B.E. Computer Science Engineering AI Machine Learning" data-category="cs">
+                            <div class="prog-icon">💻</div>
+                            <h3>B.E. Computer Science Engineering</h3>
+                            <p>Algorithms, data structures, AI, ML, full-stack development, and software engineering
+                                with industry mentorship.</p>
+                            <div class="prog-duration">⏱ 4 Years · 240 Seats · ₹95,000/yr</div>
+                            <div style="margin-top:.5rem;display:flex;gap:.5rem;flex-wrap:wrap">
+                                <span class="badge badge-blue">AICTE Approved</span>
+                                <span class="badge badge-green">Highest Demand</span>
+                            </div>
+                        </div>
+                        <div class="prog-card reveal" style="transition-delay:.06s"
+                            data-searchable="B.E. Electronics Communication ECE VLSI" data-category="ece">
+                            <div class="prog-icon">⚡</div>
+                            <h3>B.E. Electronics & Communication</h3>
+                            <p>VLSI, embedded systems, communication networks, signal processing, and RF design with
+                                world-class lab facilities.</p>
+                            <div class="prog-duration">⏱ 4 Years · 120 Seats · ₹90,000/yr</div>
+                            <div style="margin-top:.5rem;display:flex;gap:.5rem"><span class="badge badge-blue">AICTE
+                                    Approved</span></div>
+                        </div>
+                        <div class="prog-card reveal" style="transition-delay:.12s"
+                            data-searchable="B.E. Mechanical Engineering Robotics Thermodynamics" data-category="mech">
+                            <div class="prog-icon">⚙️</div>
+                            <h3>B.E. Mechanical Engineering</h3>
+                            <p>Thermodynamics, design, manufacturing, robotics, and automation engineering with CAD/CAM
+                                labs.</p>
+                            <div class="prog-duration">⏱ 4 Years · 120 Seats · ₹85,000/yr</div>
+                            <div style="margin-top:.5rem;display:flex;gap:.5rem"><span class="badge badge-blue">AICTE
+                                    Approved</span></div>
+                        </div>
+                        <div class="prog-card reveal" data-searchable="B.E. Civil Engineering Structural Construction"
+                            data-category="civil">
+                            <div class="prog-icon">🏗️</div>
+                            <h3>B.E. Civil Engineering</h3>
+                            <p>Structural design, urban planning, environmental engineering, and sustainable
+                                construction methods.</p>
+                            <div class="prog-duration">⏱ 4 Years · 60 Seats · ₹80,000/yr</div>
+                            <div style="margin-top:.5rem;display:flex;gap:.5rem"><span class="badge badge-blue">AICTE
+                                    Approved</span></div>
+                        </div>
+                        <div class="prog-card reveal" style="transition-delay:.06s"
+                            data-searchable="B.E. Information Science IT Web Networks" data-category="cs">
+                            <div class="prog-icon">🌐</div>
+                            <h3>B.E. Information Science</h3>
+                            <p>Web technologies, databases, cybersecurity, cloud computing, and network engineering
+                                curriculum.</p>
+                            <div class="prog-duration">⏱ 4 Years · 60 Seats · ₹90,000/yr</div>
+                            <div style="margin-top:.5rem;display:flex;gap:.5rem"><span class="badge badge-blue">AICTE
+                                    Approved</span></div>
+                        </div>
+                        <div class="prog-card reveal" style="transition-delay:.12s"
+                            data-searchable="B.Com Commerce Business Finance Accounting" data-category="commerce">
+                            <div class="prog-icon">📊</div>
+                            <h3>B.Com – Commerce & Finance</h3>
+                            <p>Financial accounting, business law, taxation, investment planning, and economics for
+                                commerce graduates.</p>
+                            <div class="prog-duration">⏱ 3 Years · 60 Seats · ₹65,000/yr</div>
+                            <div style="margin-top:.5rem;display:flex;gap:.5rem"><span
+                                    class="badge badge-gold">Management</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PG -->
+                <div class="tab-content" data-tab-content="pg">
+                    <div class="grid-3">
+                        <div class="prog-card reveal">
+                            <div class="prog-icon">🔬</div>
+                            <h3>M.Tech. – Data Science & AI</h3>
+                            <p>Deep learning, big data, NLP, computer vision, and real-world AI applications with
+                                research focus.</p>
+                            <div class="prog-duration">⏱ 2 Years · 30 Seats · ₹1,20,000/yr</div>
+                            <div style="margin-top:.5rem"><span class="badge badge-green">High Demand</span></div>
+                        </div>
+                        <div class="prog-card reveal" style="transition-delay:.06s">
+                            <div class="prog-icon">📱</div>
+                            <h3>M.Tech. – VLSI & Embedded Systems</h3>
+                            <p>Advanced semiconductor design, IoT, FPGA, and embedded software for electronic systems.
+                            </p>
+                            <div class="prog-duration">⏱ 2 Years · 18 Seats · ₹1,10,000/yr</div>
+                        </div>
+                        <div class="prog-card reveal" style="transition-delay:.12s">
+                            <div class="prog-icon">📊</div>
+                            <h3>MBA – Business Administration</h3>
+                            <p>General management, marketing, finance, HR, operations, and entrepreneurship with
+                                industry projects.</p>
+                            <div class="prog-duration">⏱ 2 Years · 60 Seats · ₹1,50,000/yr</div>
+                            <div style="margin-top:.5rem"><span class="badge badge-green">AICTE Approved</span></div>
+                        </div>
+                        <div class="prog-card reveal">
+                            <div class="prog-icon">🏗️</div>
+                            <h3>M.Tech. – Structural Engineering</h3>
+                            <p>Advanced structural analysis, earthquake engineering, and sustainable infrastructure
+                                design.</p>
+                            <div class="prog-duration">⏱ 2 Years · 18 Seats · ₹1,00,000/yr</div>
+                        </div>
+                        <div class="prog-card reveal" style="transition-delay:.06s">
+                            <div class="prog-icon">🛡️</div>
+                            <h3>M.Tech. – Cybersecurity</h3>
+                            <p>Network security, ethical hacking, cryptography, digital forensics, and security
+                                architecture.</p>
+                            <div class="prog-duration">⏱ 2 Years · 24 Seats · ₹1,15,000/yr</div>
+                            <div style="margin-top:.5rem"><span class="badge badge-green">New Program</span></div>
+                        </div>
+                        <div class="prog-card reveal" style="transition-delay:.12s">
+                            <div class="prog-icon">⚗️</div>
+                            <h3>M.Sc. – Applied Mathematics</h3>
+                            <p>Pure and applied mathematics with emphasis on computational methods and mathematical
+                                modelling.</p>
+                            <div class="prog-duration">⏱ 2 Years · 30 Seats · ₹70,000/yr</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PhD -->
+                <div class="tab-content" data-tab-content="phd">
+                    <div class="grid-3">
+                        <div class="prog-card reveal">
+                            <div class="prog-icon">🔭</div>
+                            <h3>Ph.D. – Computer Science</h3>
+                            <p>Research in AI, machine learning, distributed systems, NLP, and quantum computing.</p>
+                            <div class="prog-duration">⏱ 3–5 Years · Intake Based on Faculty</div>
+                            <div style="margin-top:.5rem"><span class="badge badge-blue">Full-Time / Part-Time</span>
+                            </div>
+                        </div>
+                        <div class="prog-card reveal" style="transition-delay:.06s">
+                            <div class="prog-icon">🔬</div>
+                            <h3>Ph.D. – Electronics</h3>
+                            <p>Advanced research in VLSI, wireless communication, photonics, and semiconductor devices.
+                            </p>
+                            <div class="prog-duration">⏱ 3–5 Years · Intake Based on Faculty</div>
+                        </div>
+                        <div class="prog-card reveal" style="transition-delay:.12s">
+                            <div class="prog-icon">📐</div>
+                            <h3>Ph.D. – Mathematics</h3>
+                            <p>Pure & applied mathematics research, functional analysis, statistics, and mathematical
+                                biology.</p>
+                            <div class="prog-duration">⏱ 3–5 Years · Intake Based on Faculty</div>
+                        </div>
+                        <div class="prog-card reveal">
+                            <div class="prog-icon">🏗️</div>
+                            <h3>Ph.D. – Civil Engineering</h3>
+                            <p>Smart materials, geotechnical engineering, earthquake resilience, and urban
+                                infrastructure research.</p>
+                            <div class="prog-duration">⏱ 3–5 Years · Intake Based on Faculty</div>
+                        </div>
+                        <div class="prog-card reveal" style="transition-delay:.06s">
+                            <div class="prog-icon">⚙️</div>
+                            <h3>Ph.D. – Mechanical</h3>
+                            <p>Robotics, advanced manufacturing, heat transfer, fluid dynamics, and sustainable energy
+                                systems.</p>
+                            <div class="prog-duration">⏱ 3–5 Years · Intake Based on Faculty</div>
+                        </div>
+                        <div class="prog-card reveal" style="transition-delay:.12s">
+                            <div class="prog-icon">📊</div>
+                            <h3>Ph.D. – Management</h3>
+                            <p>Business strategy, consumer behaviour, supply chain, and organizational behaviour
+                                research.</p>
+                            <div class="prog-duration">⏱ 3–5 Years · Intake Based on Faculty</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certificates -->
+                <div class="tab-content" data-tab-content="cert">
+                    <div class="grid-3">
+                        <div class="prog-card reveal">
+                            <div class="prog-icon">🐍</div>
+                            <h3>Python & Machine Learning</h3>
+                            <p>Hands-on 6-month certificate in Python programming, data analysis, and ML fundamentals.
+                            </p>
+                            <div class="prog-duration">⏱ 6 Months · ₹18,000</div>
+                        </div>
+                        <div class="prog-card reveal" style="transition-delay:.06s">
+                            <div class="prog-icon">☁️</div>
+                            <h3>Cloud Computing (AWS/Azure)</h3>
+                            <p>Cloud architecture, deployment, and DevOps practices with AWS and Azure certification
+                                prep.</p>
+                            <div class="prog-duration">⏱ 6 Months · ₹22,000</div>
+                        </div>
+                        <div class="prog-card reveal" style="transition-delay:.12s">
+                            <div class="prog-icon">🛡️</div>
+                            <h3>Ethical Hacking & Security</h3>
+                            <p>CEH-aligned curriculum covering penetration testing, threat analysis, and security tools.
+                            </p>
+                            <div class="prog-duration">⏱ 4 Months · ₹16,000</div>
+                        </div>
+                        <div class="prog-card reveal">
+                            <div class="prog-icon">📱</div>
+                            <h3>Mobile App Development</h3>
+                            <p>Build Android and iOS apps using Flutter and React Native with project-based learning.
+                            </p>
+                            <div class="prog-duration">⏱ 4 Months · ₹15,000</div>
+                        </div>
+                        <div class="prog-card reveal" style="transition-delay:.06s">
+                            <div class="prog-icon">📈</div>
+                            <h3>Digital Marketing</h3>
+                            <p>SEO, social media marketing, Google Ads, email campaigns, and analytics mastery.</p>
+                            <div class="prog-duration">⏱ 3 Months · ₹12,000</div>
+                        </div>
+                        <div class="prog-card reveal" style="transition-delay:.12s">
+                            <div class="prog-icon">🎨</div>
+                            <h3>UI/UX Design</h3>
+                            <p>Figma, user research, design thinking, prototyping, and usability testing fundamentals.
+                            </p>
+                            <div class="prog-duration">⏱ 3 Months · ₹14,000</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Download CTA -->
+            <div class="reveal"
+                style="margin-top:3rem;background:var(--clr-gradient);border-radius:var(--radius-lg);padding:2.5rem;text-align:center;color:#fff">
+                <h3 style="font-family:var(--font-heading);font-size:1.6rem;color:#fff;margin-bottom:.75rem">Download
+                    Course Prospectus 2025</h3>
+                <p style="color:rgba(255,255,255,.8);margin-bottom:1.5rem">Get detailed information about all programs,
+                    fee structure, faculty, and admission process.</p>
+                <a href="#" class="btn btn-primary">📥 Download Prospectus (PDF)</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section-pad" style="background:var(--clr-surface)">
+        <div class="container">
+            <div class="text-center">
+                <div class="section-label">Help</div>
+                <h2 class="section-title">Frequently Asked Questions</h2>
+            </div>
+            <div class="accordion" style="max-width:760px;margin:2.5rem auto 0">
+                <div class="accordion-item active">
+                    <div class="accordion-header">What are the eligibility criteria for B.E. programs? <em
+                            class="acc-icon">⌄</em></div>
+                    <div class="accordion-body">
+                        <div class="accordion-body-inner">Candidates must have completed 10+2 or equivalent with
+                            Physics, Chemistry, and Mathematics as compulsory subjects. A minimum of 45% aggregate (40%
+                            for SC/ST) is required. Admission is through Karnataka CET / JEE Main scores.</div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">Is lateral entry available? <em class="acc-icon">⌄</em></div>
+                    <div class="accordion-body">
+                        <div class="accordion-body-inner">Yes. Students with a 3-year Diploma in Engineering from a
+                            recognized institution may apply for direct admission to the 2nd year of B.E. programs
+                            through DCET (Diploma CET).</div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">What is the medium of instruction? <em class="acc-icon">⌄</em></div>
+                    <div class="accordion-body">
+                        <div class="accordion-body-inner">All programs at Greenfield College are offered in English as
+                            the medium of instruction.</div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">Are scholarships available for academic programs? <em
+                            class="acc-icon">⌄</em></div>
+                    <div class="accordion-body">
+                        <div class="accordion-body-inner">Yes. Greenfield College offers merit-based scholarships for
+                            top-ranking students, as well as need-based financial aid. Government scholarships
+                            (SC/ST/OBC) and fee concessions are also available. Visit the Admissions office for more
+                            details.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="nav-logo" style="margin-bottom:.5rem">
+                        <div class="logo-icon">🎓</div>
+                        <div>
+                            <div class="logo-name" style="color:#fff">Greenfield College</div>
+                            <div class="logo-tagline">Excellence in Education Since 1985</div>
+                        </div>
+                    </div>
+                    <p>A premier institution committed to academic excellence and research.</p>
+                    <div class="footer-socials"><a class="social-btn" href="#">📘</a><a class="social-btn"
+                            href="#">🐦</a><a class="social-btn" href="#">📸</a><a class="social-btn" href="#">💼</a>
+                    </div>
+                </div>
+                <div>
+                    <div class="footer-title">Quick Links</div>
+                    <div class="footer-links"><a href="index.html">› Home</a><a href="about.html">› About</a><a
+                            href="academics.html">› Academics</a><a href="admissions.html">› Admissions</a><a
+                            href="contact.html">› Contact</a></div>
+                </div>
+                <div>
+                    <div class="footer-title">Programs</div>
+                    <div class="footer-links"><a href="#">› B.E. CSE</a><a href="#">› B.E. ECE</a><a href="#">› B.E.
+                            Mech</a><a href="#">› MBA</a><a href="#">› M.Tech</a></div>
+                </div>
+                <div>
+                    <div class="footer-title">Contact</div>
+                    <div class="footer-links"><a href="#">📍 Greenfield Nagar, Bangalore</a><a
+                            href="tel:+918012345678">📞 +91 80 1234 5678</a><a href="mailto:info@greenfield.edu">✉️
+                            info@greenfield.edu</a></div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container"
+                style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.75rem"><span>©
+                    2025 Greenfield College. All rights reserved.</span><span><a href="#">Privacy Policy</a> · <a
+                        href="#">Terms of Use</a></span></div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

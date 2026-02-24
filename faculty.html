@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Faculty – Greenfield College</title>
+    <meta name="description"
+        content="Meet the distinguished faculty of Greenfield College — 250+ PhD professors across 10 departments." />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="page-loader">
+        <div class="loader-logo">Greenfield College</div>
+        <div class="loader-bar">
+            <div class="loader-fill"></div>
+        </div>
+    </div>
+
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-icon">🎓</div>
+                <div>
+                    <div class="logo-name">Greenfield College</div>
+                    <div class="logo-tagline">Excellence in Education Since 1985</div>
+                </div>
+            </a>
+            <div class="nav-links"><a href="index.html">Home</a><a href="about.html">About</a><a
+                    href="academics.html">Academics</a><a href="admissions.html">Admissions</a><a href="faculty.html"
+                    class="active">Faculty</a><a href="campus.html">Campus Life</a><a href="contact.html">Contact</a>
+            </div>
+            <div class="nav-actions"><button class="theme-toggle">🌙</button><a href="admissions.html"
+                    class="btn btn-primary btn-sm">Apply Now</a><button class="hamburger"
+                    id="hamburger"><span></span><span></span><span></span></button></div>
+        </div>
+    </nav>
+    <nav class="mobile-nav" id="mobileNav"><a href="index.html">🏠 Home</a><a href="about.html">🏛️ About Us</a><a
+            href="academics.html">📚 Academics</a><a href="admissions.html">📝 Admissions</a><a
+            href="faculty.html">👩‍🏫 Faculty</a><a href="campus.html">🎭 Campus Life</a><a href="contact.html">📞
+            Contact</a></nav>
+
+    <section class="page-hero">
+        <div class="container">
+            <div class="page-hero-content">
+                <div class="breadcrumb"><a href="index.html">Home</a> › <span>Faculty</span></div>
+                <h1>Faculty Directory</h1>
+                <p style="color:rgba(255,255,255,.8);max-width:540px;margin-top:.75rem">250+ distinguished educators and
+                    researchers shaping the next generation of professionals.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEARCH + FILTER -->
+    <section class="section-pad">
+        <div class="container">
+            <div
+                style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-bottom:2rem">
+                <div>
+                    <div class="section-label">Our Team</div>
+                    <h2 class="section-title" style="margin-bottom:0">Meet Our Faculty</h2>
+                </div>
+                <div class="search-box"><span class="search-icon">🔍</span><input type="text"
+                        placeholder="Search faculty name..." data-search="facultyGrid" /></div>
+            </div>
+
+            <div class="filter-chips" data-grid="facultyGrid">
+                <div class="chip active" data-filter="all">All Departments</div>
+                <div class="chip" data-filter="cs">Computer Science</div>
+                <div class="chip" data-filter="ece">Electronics</div>
+                <div class="chip" data-filter="mech">Mechanical</div>
+                <div class="chip" data-filter="civil">Civil</div>
+                <div class="chip" data-filter="mba">Management</div>
+                <div class="chip" data-filter="sci">Sciences</div>
+            </div>
+
+            <div class="grid-4" id="facultyGrid">
+
+                <div class="faculty-card reveal" data-faculty="0" data-category="cs"
+                    data-searchable="Dr. Arjun Mehta Computer Science Professor HOD">
+                    <div class="faculty-avatar">👨‍💼</div>
+                    <div class="faculty-body">
+                        <div class="faculty-dept">Computer Science</div>
+                        <div class="faculty-name">Dr. Arjun Mehta</div>
+                        <div class="faculty-title">Professor & HOD</div>
+                        <div style="display:flex;gap:.4rem;margin-top:.6rem;flex-wrap:wrap"><span
+                                class="badge badge-blue">Ph.D. IIT-B</span><span class="badge badge-green">18 yrs</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faculty-card reveal" data-faculty="1" data-category="ece"
+                    data-searchable="Dr. Priya Sharma Electronics ECE Associate Professor VLSI">
+                    <div class="faculty-avatar">👩‍🏫</div>
+                    <div class="faculty-body">
+                        <div class="faculty-dept">Electronics & Comm.</div>
+                        <div class="faculty-name">Dr. Priya Sharma</div>
+                        <div class="faculty-title">Associate Professor</div>
+                        <div style="display:flex;gap:.4rem;margin-top:.6rem;flex-wrap:wrap"><span
+                                class="badge badge-blue">Ph.D. NIT</span><span class="badge badge-green">12 yrs</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faculty-card reveal" data-faculty="2" data-category="mech"
+                    data-searchable="Dr. Rahul Verma Mechanical Engineering Professor Thermodynamics">
+                    <div class="faculty-avatar">👨‍🔬</div>
+                    <div class="faculty-body">
+                        <div class="faculty-dept">Mechanical Engineering</div>
+                        <div class="faculty-name">Dr. Rahul Verma</div>
+                        <div class="faculty-title">Professor</div>
+                        <div style="display:flex;gap:.4rem;margin-top:.6rem;flex-wrap:wrap"><span
+                                class="badge badge-blue">Ph.D. IISc</span><span class="badge badge-green">20 yrs</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faculty-card reveal" data-faculty="3" data-category="civil"
+                    data-searchable="Dr. Sunita Rao Civil Engineering HOD Associate Professor Structural">
+                    <div class="faculty-avatar">👩‍💼</div>
+                    <div class="faculty-body">
+                        <div class="faculty-dept">Civil Engineering</div>
+                        <div class="faculty-name">Dr. Sunita Rao</div>
+                        <div class="faculty-title">Associate Professor & HOD</div>
+                        <div style="display:flex;gap:.4rem;margin-top:.6rem;flex-wrap:wrap"><span
+                                class="badge badge-blue">Ph.D. IIT-M</span><span class="badge badge-green">15 yrs</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faculty-card reveal" data-faculty="4" data-category="mba"
+                    data-searchable="Prof. Kiran Nair Business Administration Marketing MBA">
+                    <div class="faculty-avatar">👨‍💻</div>
+                    <div class="faculty-body">
+                        <div class="faculty-dept">Business Administration</div>
+                        <div class="faculty-name">Prof. Kiran Nair</div>
+                        <div class="faculty-title">Assistant Professor</div>
+                        <div style="display:flex;gap:.4rem;margin-top:.6rem;flex-wrap:wrap"><span
+                                class="badge badge-gold">MBA IIM-A</span><span class="badge badge-green">9 yrs</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faculty-card reveal" data-faculty="5" data-category="sci"
+                    data-searchable="Dr. Meera Iyer Mathematics Professor Statistics Applied">
+                    <div class="faculty-avatar">👩‍🔬</div>
+                    <div class="faculty-body">
+                        <div class="faculty-dept">Mathematics</div>
+                        <div class="faculty-name">Dr. Meera Iyer</div>
+                        <div class="faculty-title">Professor</div>
+                        <div style="display:flex;gap:.4rem;margin-top:.6rem;flex-wrap:wrap"><span
+                                class="badge badge-blue">Ph.D. TIFR</span><span class="badge badge-green">22 yrs</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faculty-card reveal" data-faculty="6" data-category="sci"
+                    data-searchable="Dr. Vikram Singh Physics Associate Professor Quantum Photonics">
+                    <div class="faculty-avatar">👨‍🏫</div>
+                    <div class="faculty-body">
+                        <div class="faculty-dept">Physics</div>
+                        <div class="faculty-name">Dr. Vikram Singh</div>
+                        <div class="faculty-title">Associate Professor</div>
+                        <div style="display:flex;gap:.4rem;margin-top:.6rem;flex-wrap:wrap"><span
+                                class="badge badge-blue">Ph.D. IIT-D</span><span class="badge badge-green">14 yrs</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faculty-card reveal" data-faculty="7" data-category="cs"
+                    data-searchable="Prof. Ananya Das Computer Science Assistant Professor Web Cybersecurity">
+                    <div class="faculty-avatar">👩‍💻</div>
+                    <div class="faculty-body">
+                        <div class="faculty-dept">Computer Science</div>
+                        <div class="faculty-name">Prof. Ananya Das</div>
+                        <div class="faculty-title">Assistant Professor</div>
+                        <div style="display:flex;gap:.4rem;margin-top:.6rem;flex-wrap:wrap"><span
+                                class="badge badge-blue">M.Tech IIT-R</span><span class="badge badge-green">7 yrs</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <p style="text-align:center;margin-top:2rem;color:var(--clr-text-muted);font-size:.88rem">Showing 8 of 250+
+                faculty members. Click any card for full profile.</p>
+        </div>
+    </section>
+
+    <!-- FACULTY MODAL -->
+    <div class="modal-backdrop" id="facultyModal">
+        <div class="modal">
+            <div class="modal-header">
+                <div style="display:flex;align-items:center;gap:1rem">
+                    <div style="width:64px;height:64px;border-radius:50%;background:rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center;font-size:2.5rem"
+                        class="modal-faculty-avatar">👨‍💼</div>
+                    <div>
+                        <h3 style="color:#fff;font-size:1.2rem;margin-bottom:.2rem" class="modal-faculty-name">Faculty
+                            Name</h3>
+                        <div style="color:rgba(255,255,255,.8);font-size:.85rem" class="modal-faculty-title">Title</div>
+                        <div style="color:var(--clr-accent-light);font-size:.8rem;margin-top:.1rem"
+                            class="modal-faculty-dept">Department</div>
+                    </div>
+                </div>
+                <button class="modal-close"
+                    onclick="document.getElementById('facultyModal').classList.remove('open')">✕</button>
+            </div>
+            <div class="modal-body">
+                <div style="display:flex;flex-direction:column;gap:.9rem">
+                    <div class="contact-info-item" style="padding:.9rem">
+                        <div class="ci-icon" style="font-size:1rem">🎓</div>
+                        <div>
+                            <div class="ci-label">Experience</div>
+                            <div class="ci-value modal-faculty-exp"></div>
+                        </div>
+                    </div>
+                    <div class="contact-info-item" style="padding:.9rem">
+                        <div class="ci-icon" style="font-size:1rem">🔬</div>
+                        <div>
+                            <div class="ci-label">Research Areas</div>
+                            <div class="ci-value modal-faculty-research"></div>
+                        </div>
+                    </div>
+                    <div class="contact-info-item" style="padding:.9rem">
+                        <div class="ci-icon" style="font-size:1rem">✉️</div>
+                        <div>
+                            <div class="ci-label">Email</div>
+                            <div class="ci-value modal-faculty-email"></div>
+                        </div>
+                    </div>
+                </div>
+                <div style="margin-top:1.25rem;display:flex;gap:.75rem">
+                    <a href="contact.html" class="btn btn-dark"
+                        style="flex:1;justify-content:center;font-size:.9rem">Send Message</a>
+                    <a href="admissions.html" class="btn btn-primary"
+                        style="flex:1;justify-content:center;font-size:.9rem">Apply Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- RESEARCH HIGHLIGHTS -->
+    <section class="section-pad" style="background:var(--clr-surface)">
+        <div class="container">
+            <div class="text-center">
+                <div class="section-label">Research</div>
+                <h2 class="section-title">Research Highlights</h2>
+            </div>
+            <div class="grid-4" style="margin-top:2.5rem">
+                <div class="stat-card reveal">
+                    <div class="stat-num" data-target="320" data-suffix="+">0</div>
+                    <div class="stat-label">Publications (2024)</div>
+                </div>
+                <div class="stat-card reveal">
+                    <div class="stat-num" data-target="85" data-suffix="%">0</div>
+                    <div class="stat-label">Faculty with Ph.D.</div>
+                </div>
+                <div class="stat-card reveal">
+                    <div class="stat-num" data-target="42" data-suffix="">0</div>
+                    <div class="stat-label">Funded Research Projects</div>
+                </div>
+                <div class="stat-card reveal">
+                    <div class="stat-num" data-target="18" data-suffix="">0</div>
+                    <div class="stat-label">Patents Filed (2024)</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="nav-logo" style="margin-bottom:.5rem">
+                        <div class="logo-icon">🎓</div>
+                        <div>
+                            <div class="logo-name" style="color:#fff">Greenfield College</div>
+                            <div class="logo-tagline">Excellence in Education Since 1985</div>
+                        </div>
+                    </div>
+                    <p>A premier institution committed to academic excellence and research.</p>
+                    <div class="footer-socials"><a class="social-btn" href="#">📘</a><a class="social-btn"
+                            href="#">🐦</a><a class="social-btn" href="#">📸</a><a class="social-btn" href="#">💼</a>
+                    </div>
+                </div>
+                <div>
+                    <div class="footer-title">Quick Links</div>
+                    <div class="footer-links"><a href="index.html">› Home</a><a href="about.html">› About</a><a
+                            href="academics.html">› Academics</a><a href="admissions.html">› Admissions</a><a
+                            href="contact.html">› Contact</a></div>
+                </div>
+                <div>
+                    <div class="footer-title">Departments</div>
+                    <div class="footer-links"><a href="#">› Computer Science</a><a href="#">› Electronics</a><a
+                            href="#">› Mechanical</a><a href="#">› Civil</a><a href="#">› Management</a></div>
+                </div>
+                <div>
+                    <div class="footer-title">Contact</div>
+                    <div class="footer-links"><a href="#">📍 Greenfield Nagar, Bangalore</a><a
+                            href="tel:+918012345678">📞 +91 80 1234 5678</a><a href="mailto:info@greenfield.edu">✉️
+                            info@greenfield.edu</a></div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container"
+                style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.75rem"><span>©
+                    2025 Greenfield College. All rights reserved.</span><span><a href="#">Privacy Policy</a> · <a
+                        href="#">Terms of Use</a></span></div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
